@@ -100,7 +100,7 @@ Right Answer: 16
 
 👨‍💻 Author
 
-- 
+- Soulyman-naser
 
 ---
 
